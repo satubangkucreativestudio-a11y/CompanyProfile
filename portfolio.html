@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portofolio — Satu Bangku</title>
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<meta name="description" content="Lihat karya dan proyek kreatif Satu Bangku.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>(function(){try{var t=localStorage.getItem('sb-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;var l=localStorage.getItem('sb-lang');if(l==='en'||l==='id')document.documentElement.lang=l;}catch(e){}})();</script>
+</head>
+<body>
+<div class="bar" aria-hidden="true"></div>
+<header class="wrap"><nav aria-label="Utama">
+<a class="logo" href="index.html#top" aria-label="Satu Bangku Studio — Beranda"><img class="logo-img logo-light" src="assets/images/logo-satu-bangku.png" alt="Satu Bangku Studio"><img class="logo-img logo-dark" src="assets/images/logo-satu-bangku-dark.png" alt="Satu Bangku Studio"></a>
+<ul><li><a href="index.html#layanan">Layanan</a></li><li><a href="index.html#tentang">Tentang</a></li><li><a href="portfolio.html" aria-current="page">Portofolio</a></li><li><a href="index.html#alur">Alur kerja</a></li><li><a href="index.html#tim">Tim</a></li></ul>
+<div class="nav-controls">
+<div class="lang-switch" role="group" aria-label="Pilih bahasa">
+<button class="lang-btn" type="button" data-lang="id" aria-pressed="true" aria-label="Bahasa Indonesia" title="Bahasa Indonesia"><svg viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="8" fill="#e70011"/><rect y="8" width="24" height="8" fill="#ffffff"/></svg></button>
+<button class="lang-btn" type="button" data-lang="en" aria-pressed="false" aria-label="English" title="English"><svg viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#012169"/><path d="M0 0l24 16M24 0L0 16" stroke="#fff" stroke-width="3.2"/><path d="M0 0l24 16M24 0L0 16" stroke="#c8102e" stroke-width="1.6"/><path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="5"/><path d="M12 0v16M0 8h24" stroke="#c8102e" stroke-width="3"/></svg></button>
+</div>
+<button class="theme-switch" type="button" aria-pressed="false" aria-label="Aktifkan mode gelap" title="Mode gelap">
+<svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+<svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+</button>
+</div>
+<a class="btn" href="index.html#kontak">Mulai proyek</a>
+<button class="menu" type="button" aria-label="Buka menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</nav></header>
+<aside class="desktop-notice wrap" id="desktop-notice" role="status">
+<span class="desktop-notice-icon" aria-hidden="true">i</span>
+<p>Untuk tampilan portofolio yang lebih optimal, disarankan menggunakan desktop.</p>
+<button class="desktop-notice-close" type="button" aria-label="Tutup notifikasi">×</button>
+</aside>
+
+<main id="top">
+<section class="hero portfolio-hero wrap">
+<p class="portfolio-kicker">PORTOFOLIO SATU BANGKU</p>
+<h1>Dari obrolan, jadi <span>karya.</span></h1>
+<p class="portfolio-hero-desc">Setiap proyek di sini dimulai dari satu percakapan sederhana. Mulai dari sistem IoT dan ERP, website, konten media sosial, sampai dokumentasi dan desain promosi.</p>
+</section>
+<section class="portfolio-gallery wrap" id="galeri-karya" aria-label="Galeri portofolio">
+<div class="portfolio-toolbar">
+<div class="portfolio-filters" role="group" aria-label="Filter kategori portofolio">
+<button class="portfolio-filter" type="button" data-filter="all" aria-pressed="true">Semua karya</button>
+<button class="portfolio-filter" type="button" data-filter="iot" aria-pressed="false">IoT</button>
+<button class="portfolio-filter" type="button" data-filter="sistem" aria-pressed="false">Sistem &amp; ERP</button>
+<button class="portfolio-filter" type="button" data-filter="website" aria-pressed="false">Website</button>
+<button class="portfolio-filter" type="button" data-filter="videografi" aria-pressed="false">Videografi</button>
+<button class="portfolio-filter" type="button" data-filter="media-sosial" aria-pressed="false">Media Sosial</button>
+<button class="portfolio-filter" type="button" data-filter="desain" aria-pressed="false">Desain Grafis</button>
+<button class="portfolio-filter" type="button" data-filter="branding" aria-pressed="false">Branding</button>
+<button class="portfolio-filter" type="button" data-filter="iklan" aria-pressed="false">Periklanan</button>
+</div>
+<p class="portfolio-result-count" id="portfolio-result-count" role="status" aria-live="polite"></p>
+</div>
+<div class="portfolio-grid" data-filter="all">
+<article class="portfolio-project is-featured" data-category="sistem" aria-labelledby="project-title-erp">
+<div class="portfolio-project-visual website-showcase workspace-showcase">
+<div class="website-laptop"><div class="website-laptop-screen"><div class="portfolio-project-gallery workspace-gallery">
+<img class="project-shot-featured" src="assets/images/workspace-dashboard.png" alt="Dashboard ringkasan aktivitas Satu Bangku Studio Workspace" fetchpriority="high">
+<img src="assets/images/workspace-board.png" alt="Papan kerja untuk mengelola progres dan deadline proyek" loading="lazy">
+<img src="assets/images/workspace-invoices.png" alt="Halaman invoice dan pencatatan pembayaran klien" loading="lazy">
+</div></div><span class="website-laptop-base" aria-hidden="true"></span></div>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">SISTEM INFORMASI · ERP</span>
+<h2 id="project-title-erp">Satu Bangku Studio Workspace — Sistem Manajemen Studio (ERP)</h2>
+<p>Workspace terpadu untuk mengelola proyek, penawaran, order, klien, invoice, dan pembayaran.</p>
+<ul class="project-tags" aria-label="Fitur sistem"><li>Dashboard</li><li>Papan kerja</li><li>Penawaran &amp; order</li><li>Invoice &amp; pembayaran</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project" data-category="iot" aria-labelledby="project-title">
+<div class="portfolio-project-visual iot-phone-showcase"><div class="iot-phone-frame"><img src="assets/images/iot-pdam.png" alt="Dashboard IoT untuk pemantauan meter air PDAM" fetchpriority="high"></div></div>
+<div class="portfolio-copy">
+<span class="portfolio-label">IOT · WATER METER MONITORING</span>
+<h2 id="project-title">Development of an IoT-Based Water Meter Monitoring System for PDAM</h2>
+<p>Enabling real-time monitoring, data visualization, and automated reporting.</p>
+<ul class="project-tags" aria-label="Teknologi dan fitur"><li>IoT</li><li>Real-time monitoring</li><li>Data visualization</li><li>Automated reporting</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project" data-category="iot" aria-labelledby="project-title-kayu">
+<div class="portfolio-project-visual iot-phone-showcase"><div class="iot-phone-frame"><img src="assets/images/iot-kayu.png" alt="Dashboard IoT untuk pemantauan panjang kayu dan conveyor" loading="lazy"></div></div>
+<div class="portfolio-copy">
+<span class="portfolio-label">IOT · WOOD &amp; CONVEYOR MONITORING</span>
+<h2 id="project-title-kayu">Development of an IoT-Based Real-Time Wood Length &amp; Conveyor Monitoring System</h2>
+<p>Dashboard IoT untuk memantau panjang kayu secara real-time serta proses conveyor.</p>
+<ul class="project-tags" aria-label="Teknologi dan fitur"><li>IoT</li><li>Real-time monitoring</li><li>Wood length</li><li>Conveyor</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project" data-category="iot" aria-labelledby="project-title-counter">
+<div class="portfolio-project-visual iot-phone-showcase"><div class="iot-phone-frame"><img src="assets/images/iot-counter.png" alt="Dashboard penghitung item produksi dan deteksi barang reject" loading="lazy"></div></div>
+<div class="portfolio-copy">
+<span class="portfolio-label">IOT · PRODUCTION LINE MONITORING</span>
+<h2 id="project-title-counter">Development of an IoT-Based Production Line Item Counting System</h2>
+<p>Automated counting, reject detection, and real-time monitoring for production lines.</p>
+<ul class="project-tags" aria-label="Teknologi dan fitur"><li>IoT</li><li>Automated counting</li><li>Reject detection</li><li>Real-time monitoring</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project" data-category="iot" aria-labelledby="project-title-auto">
+<div class="portfolio-project-visual iot-phone-showcase"><div class="iot-phone-frame"><img src="assets/images/iot-auto.png" alt="Dashboard IoT kontrol pengisian air otomatis dan monitoring real-time" loading="lazy"></div></div>
+<div class="portfolio-copy">
+<span class="portfolio-label">IOT · AUTOMATIC WATER FILLING</span>
+<h2 id="project-title-auto">Development of an IoT-Based Automatic Water Filling Control System</h2>
+<p>Real-time monitoring and smart control features for automatic water-filling operations.</p>
+<ul class="project-tags" aria-label="Teknologi dan fitur"><li>IoT</li><li>Automatic water filling</li><li>Smart control</li><li>Real-time monitoring</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project" data-category="iot" aria-labelledby="project-title-motor">
+<div class="portfolio-project-visual iot-phone-showcase"><div class="iot-phone-frame"><div class="portfolio-project-dual motor-gallery"><img src="assets/images/pentol1.png" alt="Panel dimming, tegangan output, dan pengaturan PID motor AC" loading="lazy"><img src="assets/images/pentol2.png" alt="Grafik RPM motor dan jumlah produk pentol" loading="lazy"></div></div></div>
+<div class="portfolio-copy">
+<span class="portfolio-label">IOT · AC MOTOR SPEED CONTROL</span>
+<h2 id="project-title-motor">Development of an IoT-Based AC Motor Speed Control System with Real-Time Monitoring and PID Control</h2>
+<p>Real-time monitoring and PID-based control for an AC motor speed system.</p>
+<ul class="project-tags" aria-label="Teknologi dan fitur"><li>IoT</li><li>AC motor</li><li>Speed control</li><li>Real-time monitoring</li><li>PID control</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project is-featured" data-category="website" aria-labelledby="project-title-invitation">
+<div class="portfolio-project-visual website-showcase invitation-showcase">
+<div class="website-laptop"><div class="website-laptop-screen"><div class="portfolio-project-gallery invitation-gallery">
+<img src="assets/images/wedding-invitation-cover.png" alt="Halaman sampul undangan digital Aditya dan Sekar" loading="lazy">
+<img src="assets/images/wedding-invitation-rsvp.png" alt="Form konfirmasi kehadiran dan jumlah tamu undangan" loading="lazy">
+<img src="assets/images/wedding-invitation-couple.png" alt="Halaman profil kedua mempelai" loading="lazy">
+<img src="assets/images/wedding-invitation-story.png" alt="Cerita perjalanan kedua mempelai" loading="lazy">
+<img src="assets/images/wedding-invitation-location.png" alt="Informasi lokasi acara dengan peta" loading="lazy">
+</div></div><span class="website-laptop-base" aria-hidden="true"></span></div>
+<div class="website-phone" aria-hidden="true"><img src="assets/images/wedding-invitation-cover.png" alt="" loading="lazy"></div>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">WEBSITE · UNDANGAN DIGITAL</span>
+<h2 id="project-title-invitation">Website Undangan Pernikahan Custom</h2>
+<p>Undangan digital personal dengan konfirmasi kehadiran yang direkap otomatis ke spreadsheet, foto pilihan, dan musik yang bisa disesuaikan.</p>
+<ul class="project-tags" aria-label="Fitur undangan"><li>Desain custom</li><li>RSVP online</li><li>Rekap spreadsheet</li><li>Foto pilihan</li><li>Musik pilihan</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project" data-category="website" aria-labelledby="project-title-personal">
+<div class="portfolio-project-visual website-showcase">
+<div class="website-laptop"><div class="website-laptop-screen"><img src="assets/images/personal-portfolio-website.png" alt="Tampilan website portofolio personal bidang engineering, IoT, dan PLC" loading="lazy"></div><span class="website-laptop-base" aria-hidden="true"></span></div>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">WEBSITE · PERSONAL PORTFOLIO</span>
+<h2 id="project-title-personal">Personal Portfolio Website — Electronics &amp; IoT Engineering</h2>
+<p>Website portofolio personal untuk menampilkan profil engineering, pengalaman IoT, PLC, dan karya proyek.</p>
+<ul class="project-tags" aria-label="Fitur website"><li>Website</li><li>Personal portfolio</li><li>IoT</li><li>PLC</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project" data-category="website" aria-labelledby="project-title-depo">
+<div class="portfolio-project-visual website-showcase">
+<div class="website-laptop"><div class="website-laptop-screen"><img src="assets/images/depo-galon-tirta-fresh.png" alt="Dashboard website pencatatan dan operasional Depo Galon Tirta Fresh" loading="lazy"></div><span class="website-laptop-base" aria-hidden="true"></span></div>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">WEBSITE · DEPO OPERATIONS</span>
+<h2 id="project-title-depo">Website Pencatatan Depo Galon — Tirta Fresh</h2>
+<p>Dashboard operasional untuk mencatat penjualan, pengeluaran, kas, stok, supplier, dan laporan depo galon.</p>
+<ul class="project-tags" aria-label="Fitur website"><li>Website</li><li>Pencatatan penjualan</li><li>Manajemen stok</li><li>Laporan</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project" data-category="media-sosial branding" aria-labelledby="project-title-phl-champions">
+<div class="portfolio-project-visual social-media-visual">
+<div class="social-phone-frame">
+<button class="social-preview-trigger" type="button" aria-label="Buka preview layar penuh: konten juara dan champions Pasuruan Hockey League">
+<img src="assets/images/pasuruan-hockey-league-champions.webp" alt="Feed Instagram Pasuruan Hockey League berisi publikasi juara turnamen" loading="lazy">
+</button>
+</div>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">BRANDING &amp; MEDIA SOSIAL · PHL</span>
+<h2 id="project-title-phl-champions">Pasuruan Hockey League — Konten Juara &amp; Champions</h2>
+<p>Publikasi khusus hasil dan juara turnamen untuk akun Instagram @pasuruanhockeyleague.</p>
+<ul class="project-tags" aria-label="Jenis layanan"><li>Branding</li><li>Instagram</li><li>Social media management</li><li>Konten turnamen</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project is-featured" data-category="desain branding" aria-labelledby="project-title-fhi">
+<div class="portfolio-project-visual portfolio-project-gallery hockey-gallery">
+<img class="project-shot-featured" src="assets/images/fhi-best-moment.png" alt="Poster Best Moment pertandingan hockey indoor Kota Pasuruan" loading="lazy">
+<img src="assets/images/fhi-full-time.png" alt="Poster hasil pertandingan hockey Kota Pasuruan melawan Kota Malang" loading="lazy">
+<img src="assets/images/fhi-schedule.png" alt="Poster jadwal pertandingan hockey indoor Kota Pasuruan" loading="lazy">
+<img src="assets/images/fhi-match-day.jpg" alt="Poster Match Day hockey Kota Pasuruan melawan Kota Malang" loading="lazy">
+<img src="assets/images/fhi-team.jpg" alt="Poster tim Men's Indoor Hockey Kota Pasuruan" loading="lazy">
+<img src="assets/images/fhi-runner-up.png" alt="Poster pencapaian runner-up Men's Indoor Hockey Kota Pasuruan" loading="lazy">
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">BRANDING &amp; DESAIN GRAFIS · FHI</span>
+<h2 id="project-title-fhi">Desain Grafis Hockey Indoor — FHI Kota Pasuruan</h2>
+<p>Seri materi visual pertandingan dan tim, mulai dari poster match day, jadwal, hasil pertandingan, hingga apresiasi prestasi.</p>
+<ul class="project-tags" aria-label="Jenis desain"><li>Branding</li><li>Desain grafis</li><li>Poster pertandingan</li><li>Jadwal</li><li>Konten olahraga</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project is-featured" data-category="desain branding iklan" aria-labelledby="project-title-masakan-padang">
+<div class="portfolio-project-visual portfolio-project-gallery hockey-gallery masakan-padang-gallery">
+<img class="project-shot-featured" src="assets/images/masakan-padang-campaign.jpg" alt="Kampanye digital Masakan Padang dengan paket lengkap, harga bersahabat, dan pesan antar" loading="lazy">
+<img src="assets/images/masakan-padang-social-grid.png" alt="Mockup empat feed media sosial Masakan Padang dengan visual produk dan promosi" loading="lazy">
+<img src="assets/images/masakan-padang-rendang.jpg" alt="Visual produk rendang Masakan Padang untuk iklan digital" loading="lazy">
+<img src="assets/images/masakan-padang-tomyum.jpg" alt="Visual produk tom yum Masakan Padang untuk iklan digital" loading="lazy">
+<img src="assets/images/masakan-padang-nasi-padang.jpg" alt="Visual paket nasi Padang Masakan Padang untuk iklan digital" loading="lazy">
+<img src="assets/images/masakan-padang-balado.jpg" alt="Visual ayam balado Masakan Padang untuk iklan digital" loading="lazy">
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">DESAIN GRAFIS · BRANDING · DIGITAL ADVERTISING</span>
+<h2 id="project-title-masakan-padang">Masakan Padang — Sistem Kampanye Digital Terpadu</h2>
+<p>Satu sistem visual untuk promosi makanan: logo, warna kuning-oranye-merah, headline, paket menu, pesan antar, dan visual produk disatukan untuk feed, banner, serta iklan digital.</p>
+<ul class="project-tags" aria-label="Jenis layanan"><li>Desain grafis</li><li>Branding</li><li>Digital advertising</li><li>Social media</li><li>Visual campaign</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project is-featured" data-category="iklan" aria-labelledby="project-title-masakan-padang-store-preview">
+<div class="portfolio-project-visual portfolio-project-gallery hockey-gallery masakan-padang-gallery store-preview-gallery">
+<img class="project-shot-featured" src="assets/images/masakan-padang-halaman-toko.png" alt="Pratinjau halaman toko Masakan Padang pada aplikasi pesan-antar" loading="lazy">
+<img src="assets/images/masakan-padang-detail-menu.png" alt="Pratinjau detail menu Paket Nasi Padang Lengkap pada aplikasi pesan-antar" loading="lazy">
+<img src="assets/images/masakan-padang-keranjang.png" alt="Pratinjau keranjang pesanan Masakan Padang pada aplikasi pesan-antar" loading="lazy">
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">DIGITAL ADVERTISING · DELIVERY PLATFORM</span>
+<h2 id="project-title-masakan-padang-store-preview">Masakan Padang — Pratinjau Toko pada Aplikasi Pesan-Antar</h2>
+<p>Satu alur digital advertising untuk toko Masakan Padang: halaman toko, detail menu, dan keranjang pesanan disatukan dalam satu pengalaman pesan-antar yang konsisten.</p>
+<ul class="project-tags" aria-label="Jenis layanan"><li>Digital advertising</li><li>Delivery platform</li><li>Store preview</li><li>Menu detail</li><li>Checkout preview</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project" data-category="media-sosial branding" aria-labelledby="project-title-phl-results">
+<div class="portfolio-project-visual social-media-visual">
+<div class="social-phone-frame">
+<button class="social-preview-trigger" type="button" aria-label="Buka preview layar penuh: hasil pertandingan dan klasemen Pasuruan Hockey League">
+<img src="assets/images/pasuruan-hockey-league-match-results.webp" alt="Feed Instagram Pasuruan Hockey League menampilkan klasemen, skor, dan jadwal pertandingan" loading="lazy">
+</button>
+</div>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">BRANDING &amp; MEDIA SOSIAL · PHL</span>
+<h2 id="project-title-phl-results">Pasuruan Hockey League — Hasil &amp; Klasemen</h2>
+<p>Feed jadwal, skor pertandingan, dan klasemen akhir yang dikelola terpisah untuk akun @pasuruanhockeyleague.</p>
+<ul class="project-tags" aria-label="Jenis layanan"><li>Branding</li><li>Instagram</li><li>Social media management</li><li>Hasil pertandingan</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project" data-category="media-sosial branding" aria-labelledby="project-title-phl-2025">
+<div class="portfolio-project-visual social-media-visual">
+<div class="social-phone-frame">
+<button class="social-preview-trigger" type="button" aria-label="Buka preview layar penuh: feed dan highlight Pasuruan Hockey League 2025">
+<img src="assets/images/pasuruan-hockey-league-2025-feed.webp" alt="Profil Instagram Pasuruan Hockey League dengan highlight musim dan konten 2025" loading="lazy">
+</button>
+</div>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">BRANDING &amp; MEDIA SOSIAL · PHL 2025</span>
+<h2 id="project-title-phl-2025">PHL 2025 — Feed &amp; Highlight Instagram</h2>
+<p>Penataan profil, highlight musim, dan konten kejuaraan 2025 untuk akun @pasuruanhockeyleague.</p>
+<ul class="project-tags" aria-label="Jenis layanan"><li>Branding</li><li>Instagram</li><li>Social media management</li><li>Konten kejuaraan</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project" data-category="media-sosial branding" aria-labelledby="project-title-fhi-social">
+<div class="portfolio-project-visual social-phone-showcase">
+<div class="social-phone-frame">
+<div class="portfolio-project-gallery fhi-social-gallery">
+<img src="assets/images/fhi-kota-pasuruan-social-feed.webp" alt="Feed Instagram FHI Kota Pasuruan berisi poster semifinal dan match day" loading="lazy">
+<img src="assets/images/fhi-kota-pasuruan-event-feed.webp" alt="Feed Instagram FHI Kota Pasuruan berisi dokumentasi tim, prestasi, dan pertandingan hockey indoor" loading="lazy">
+</div>
+</div>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">BRANDING &amp; MEDIA SOSIAL · FHI KOTA PASURUAN</span>
+<h2 id="project-title-fhi-social">FHI Kota Pasuruan — Konten Instagram &amp; Dokumentasi</h2>
+<p>Rangkaian visual Instagram yang mencakup publikasi pertandingan, potret tim, hasil dan dokumentasi kegiatan hockey indoor.</p>
+<ul class="project-tags" aria-label="Jenis layanan"><li>Branding</li><li>Instagram</li><li>Konten pertandingan</li><li>Dokumentasi event</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project" data-category="desain" aria-labelledby="project-title-ppdb">
+<div class="portfolio-project-visual portfolio-project-gallery ppdb-gallery">
+<img src="assets/images/ppdb-feb-2025-26.webp" alt="Brosur PPDB 2025–2026 dengan program keahlian SMKS Dharma Wirawan Pasuruan" loading="lazy">
+<img src="assets/images/ppdb-brosur-smks-dharma-wirawan-2025-26.webp" alt="Brosur informasi PPDB SMKS Dharma Wirawan 04 Pasuruan" loading="lazy">
+<img src="assets/images/ppdb-brosur-smks-dharma-wirawan-2026-27.webp" alt="Brosur PPDB SMKS Dharma Wirawan Pasuruan tahun ajaran 2026–2027" loading="lazy">
+<img src="assets/images/ppdb-smks-dharma-wirawan-2027-28.webp" alt="Desain promosi SPMB SMK Dharma Wirawan Pasuruan tahun 2027–2028" loading="lazy">
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">DESAIN GRAFIS · PENDIDIKAN</span>
+<h2 id="project-title-ppdb">Brosur PPDB — SMKS Dharma Wirawan Pasuruan</h2>
+<p>Seri brosur dan materi promosi penerimaan siswa baru, menampilkan program keahlian, fasilitas, dan informasi pendaftaran.</p>
+<ul class="project-tags" aria-label="Jenis desain"><li>Desain grafis</li><li>Brosur PPDB</li><li>Materi promosi</li><li>Pendidikan</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project is-featured" data-category="videografi" aria-labelledby="project-title-drone">
+<div class="portfolio-project-visual portfolio-video">
+<button class="video-play" type="button" data-video-id="lfdSBt_3lHw" data-video-title="Footage Drone Haul Akbar KH Abdul Hamid Pasuruan" aria-label="Putar video: Footage Drone Haul Akbar KH Abdul Hamid Pasuruan">
+<img src="https://i.ytimg.com/vi/lfdSBt_3lHw/hqdefault.jpg" alt="" loading="lazy">
+<span aria-hidden="true">▶</span>
+</button>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">VIDEO · DRONE FOOTAGE</span>
+<h2 id="project-title-drone">Footage Drone Haul Akbar KH Abdul Hamid Pasuruan</h2>
+<p>Dokumentasi udara Haul Akbar KH Abdul Hamid Pasuruan.</p>
+<ul class="project-tags" aria-label="Jenis video"><li>Videografi</li><li>Drone</li><li>Dokumentasi acara</li></ul>
+<a class="video-source" href="https://youtu.be/lfdSBt_3lHw" target="_blank" rel="noopener noreferrer">Tonton di YouTube ↗</a>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project short-accent-1" data-category="videografi" aria-labelledby="project-title-short-1">
+<div class="portfolio-project-visual portfolio-video portfolio-video-short">
+<button class="video-play" type="button" data-video-id="4J77qZdJ_pw" data-video-title="Full Time Hockey" aria-label="Putar Full Time Hockey">
+<img src="https://i.ytimg.com/vi/4J77qZdJ_pw/hqdefault.jpg" alt="Thumbnail Full Time Hockey" loading="lazy">
+<span aria-hidden="true">▶</span>
+</button>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">VIDEO · YOUTUBE SHORT</span>
+<h2 id="project-title-short-1">Full Time Hockey</h2>
+<p>Rekaman vertikal momen full time pertandingan hockey, menangkap suasana akhir laga secara singkat.</p>
+<ul class="project-tags" aria-label="Jenis video"><li>Videografi</li><li>YouTube Short</li><li>Konten vertikal</li></ul>
+<a class="video-source" href="https://youtube.com/shorts/4J77qZdJ_pw?feature=share" target="_blank" rel="noopener noreferrer">Tonton di YouTube ↗</a>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project short-accent-2" data-category="videografi" aria-labelledby="project-title-short-2">
+<div class="portfolio-project-visual portfolio-video portfolio-video-short">
+<button class="video-play" type="button" data-video-id="A6P-Ixt06BI" data-video-title="Dokumentasi Friendly Match Hockey" aria-label="Putar Dokumentasi Friendly Match Hockey">
+<img src="https://i.ytimg.com/vi/A6P-Ixt06BI/hqdefault.jpg" alt="Thumbnail Dokumentasi Friendly Match Hockey" loading="lazy">
+<span aria-hidden="true">▶</span>
+</button>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">VIDEO · YOUTUBE SHORT</span>
+<h2 id="project-title-short-2">Dokumentasi Friendly Match Hockey</h2>
+<p>Dokumentasi friendly match hockey dalam format vertikal, merekam jalannya laga persahabatan dan suasana lapangan.</p>
+<ul class="project-tags" aria-label="Jenis video"><li>Videografi</li><li>YouTube Short</li><li>Konten vertikal</li></ul>
+<a class="video-source" href="https://youtube.com/shorts/A6P-Ixt06BI?feature=share" target="_blank" rel="noopener noreferrer">Tonton di YouTube ↗</a>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project short-accent-3" data-category="videografi" aria-labelledby="project-title-short-3">
+<div class="portfolio-project-visual portfolio-video portfolio-video-short">
+<button class="video-play" type="button" data-video-id="WeOws7h-NdI" data-video-title="Dokumentasi latihan Hockey di SM Futsal" aria-label="Putar Dokumentasi latihan Hockey di SM Futsal">
+<img src="https://i.ytimg.com/vi/WeOws7h-NdI/hqdefault.jpg" alt="Thumbnail Dokumentasi latihan Hockey di SM Futsal" loading="lazy">
+<span aria-hidden="true">▶</span>
+</button>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">VIDEO · YOUTUBE SHORT</span>
+<h2 id="project-title-short-3">Dokumentasi latihan Hockey di SM Futsal</h2>
+<p>Dokumentasi sesi latihan hockey di SM Futsal, menampilkan aktivitas latihan dan suasana lapangan.</p>
+<ul class="project-tags" aria-label="Jenis video"><li>Videografi</li><li>YouTube Short</li><li>Konten vertikal</li></ul>
+<a class="video-source" href="https://youtube.com/shorts/WeOws7h-NdI?feature=share" target="_blank" rel="noopener noreferrer">Tonton di YouTube ↗</a>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project short-accent-4" data-category="videografi" aria-labelledby="project-title-short-4">
+<div class="portfolio-project-visual portfolio-video portfolio-video-short">
+<button class="video-play" type="button" data-video-id="F_imYS7ztaw" data-video-title="Dokumentasi Latihan Hockey Pasuruan" aria-label="Putar Dokumentasi Latihan Hockey Pasuruan">
+<img src="https://i.ytimg.com/vi/F_imYS7ztaw/hqdefault.jpg" alt="Thumbnail Dokumentasi Latihan Hockey Pasuruan" loading="lazy">
+<span aria-hidden="true">▶</span>
+</button>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">VIDEO · YOUTUBE SHORT</span>
+<h2 id="project-title-short-4">Dokumentasi Latihan Hockey Pasuruan</h2>
+<p>Dokumentasi latihan hockey Pasuruan, menampilkan ritme latihan dan aktivitas tim dalam format vertikal.</p>
+<ul class="project-tags" aria-label="Jenis video"><li>Videografi</li><li>YouTube Short</li><li>Konten vertikal</li></ul>
+<a class="video-source" href="https://youtube.com/shorts/F_imYS7ztaw?feature=share" target="_blank" rel="noopener noreferrer">Tonton di YouTube ↗</a>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project short-accent-5" data-category="videografi" aria-labelledby="project-title-short-5">
+<div class="portfolio-project-visual portfolio-video portfolio-video-short">
+<button class="video-play" type="button" data-video-id="MK2TeIfw9qo" data-video-title="Dokumentasi Penutupan Porprov Jatim" aria-label="Putar Dokumentasi Penutupan Porprov Jatim">
+<img src="https://i.ytimg.com/vi/MK2TeIfw9qo/hqdefault.jpg" alt="Thumbnail Dokumentasi Penutupan Porprov Jatim" loading="lazy">
+<span aria-hidden="true">▶</span>
+</button>
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">VIDEO · YOUTUBE SHORT</span>
+<h2 id="project-title-short-5">Dokumentasi Penutupan Porprov Jatim</h2>
+<p>Dokumentasi penutupan Porprov Jatim dalam format vertikal, menangkap suasana akhir kegiatan dan momen penutupan.</p>
+<ul class="project-tags" aria-label="Jenis video"><li>Videografi</li><li>YouTube Short</li><li>Konten vertikal</li></ul>
+<a class="video-source" href="https://youtube.com/shorts/MK2TeIfw9qo?feature=share" target="_blank" rel="noopener noreferrer">Tonton di YouTube ↗</a>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+<article class="portfolio-project" data-category="desain" aria-labelledby="project-title-stan">
+<div class="portfolio-project-visual portfolio-project-gallery stan-gallery">
+<img src="assets/images/stan-banner-samping-koleksi-foto.webp" alt="Banner samping booth berisi koleksi foto kegiatan siswa" loading="lazy">
+<img src="assets/images/stan-banner-tengah-gebyar-karya.webp" alt="Banner tengah Gebyar Karya SMKS Dharma Wirawan" loading="lazy">
+<img src="assets/images/stan-selamat-datang.webp" alt="Banner Selamat Datang untuk acara Gebyar Karya SMKS Dharma Wirawan" loading="lazy">
+<img src="assets/images/stan-banner-samping-koleksi-foto-2.webp" alt="Desain banner samping kedua berisi koleksi foto kegiatan siswa" loading="lazy">
+</div>
+<div class="portfolio-copy">
+<span class="portfolio-label">DESAIN GRAFIS · EVENT SEKOLAH</span>
+<h2 id="project-title-stan">Desain Booth Gebyar Karya — SMKS Dharma Wirawan</h2>
+<p>Satu paket visual stan acara yang memadukan banner tengah, banner sambutan, dan dua banner koleksi foto kegiatan.</p>
+<ul class="project-tags" aria-label="Jenis desain"><li>Desain booth</li><li>Banner acara</li><li>Gebyar Karya</li><li>Pendidikan</li></ul>
+<a class="btn ghost" href="index.html#kontak">Diskusikan proyek</a>
+</div>
+</article>
+</div>
+<div class="portfolio-empty" id="portfolio-empty" role="status" hidden>
+<p id="portfolio-empty-text">Belum ada karya di kategori ini. Kirimkan dokumentasi proyek untuk ditambahkan ke galeri.</p>
+<button class="btn ghost" id="portfolio-reset" type="button">Tampilkan semua karya</button>
+</div>
+</section>
+<section class="portfolio-cta wrap" aria-labelledby="portfolio-cta-title">
+<div class="portfolio-cta-copy">
+<span class="portfolio-cta-kicker">MULAI KOLABORASI</span>
+<h2 id="portfolio-cta-title">Punya ide atau proyek serupa?</h2>
+<p>Ceritakan kebutuhan website, sistem IoT, dokumentasi, branding, atau materi promosi Anda. Kita duduk bareng dulu, baru dikerjakan.</p>
+</div>
+<div class="portfolio-cta-actions">
+<a class="btn portfolio-cta-primary" href="index.html#kontak">Mulai proyek <span aria-hidden="true">↗</span></a>
+<a class="btn ghost portfolio-cta-secondary" href="index.html#layanan">Lihat layanan</a>
+</div>
+</section>
+</main>
+<footer class="wrap portfolio-footer"><span>© <span id="y">2026</span> Satu Bangku</span><a class="footer-home" href="index.html#top"><span aria-hidden="true">←</span>Kembali ke beranda</a></footer>
+<a class="up" href="#top" aria-label="Kembali ke atas"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></span></a>
+<script src="portfolio.js"></script>
+<script src="slideshow.js"></script>
+<script src="controls.js"></script>
+</body>
+</html>
